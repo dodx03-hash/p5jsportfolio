@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 p5.js 포트폴리오</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 40px 24px;
+      background: #fdfcfb; /* 부드러운 배경색 */
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+    }
+    h1 {
+      margin-bottom: 5px;
+      font-size: 2rem;
+      color: #2c3e50;
+    }
+    .subtitle {
+      margin-bottom: 30px;
+      color: #7f8c8d;
+      font-size: 1rem;
+    }
+    #projects {
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 2행 2열 세팅 */
+      width: 100%;
+      max-width: 800px;
+      gap: 20px;
+    }
+    .card {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05); /* 고급스러운 그림자 효과 */
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    /* 마우스 올렸을 때 살짝 위로 떠오르는 애니메이션 */
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+    .cell {
+      aspect-ratio: 16 / 9;
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid #eaeaea;
+      background: #fafafa;
+    }
+    .cell iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 600px; 
+      height: 400px;
+      border: none;
+      transform-origin: top left;
+      transform: scale(0.6); /* 카드 크기에 맞춰 캔버스 비율 축소 */
+    }
+    .label {
+      text-align: center;
+      margin-top: 12px;
+      font-weight: bold;
+      color: #34495e;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎨 나의 p5.js 작품 모음</h1>
+  <p class="subtitle">Interactive Art Portfolio</p>
+
+  <main id="projects">
+    <div class="card">
+      <div class="cell">
+        <iframe src="sample1/index.html"></iframe>
+      </div>
+      <div class="label">과제 1 (정적)</div>
+    </div>
+
+    <div class="card">
+      <div class="cell">
+        <iframe src="sample4/index.html"></iframe>
+      </div>
+      <div class="label">과제 4 (동적)</div>
+    </div>
+
+    <div class="card">
+      <div class="cell">
+        <iframe src="sample2/index.html"></iframe>
+      </div>
+      <div class="label">과제 2 (동적)</div>
+    </div>
+
+    <div class="card">
+      <div class="cell">
+        <iframe src="sample3/index.html"></iframe>
+      </div>
+      <div class="label">과제 3 (동적)</div>
+    </div>
+  </main>
+
+</body>
+</html>
